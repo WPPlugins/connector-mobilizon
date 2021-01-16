@@ -1,7 +1,7 @@
 # Connector for Mobilizon
 Contributors: dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 Requires at least: 5.6
 Tested up to: 5.6
 Requires PHP: 5.4
@@ -27,6 +27,10 @@ The source code is available on [Github](https://github.com/dwaxweiler/connector
 4. Shortcut creation
 
 ## Changelog
+
+### [0.2.1] - 2021-01-15
+Fixed
+- Add missing backtick to `readme.txt`
 
 ### [0.2.0] - 2021-01-15
 Added
