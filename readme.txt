@@ -1,9 +1,9 @@
 # Connector for Mobilizon
 Contributors: dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 Requires at least: 5.6
-Tested up to: 5.6
+Tested up to: 5.7
 Requires PHP: 5.4
 License: Apache-2.0
 
@@ -28,17 +28,23 @@ The source code is available on [Github](https://github.com/dwaxweiler/connector
 
 ## Changelog
 
+### [0.2.2] - 2021-03-10
+#### Changed
+- Confirm compatibility with WordPress 5.7
+- Update graphql dependency
+- Update dev dependencies jsdom, webpack, webpack-cli, webpack-stream
+
 ### [0.2.1] - 2021-01-15
-Fixed
+#### Fixed
 - Add missing backtick to `readme.txt`
 
 ### [0.2.0] - 2021-01-15
-Added
+#### Added
 - `changelog.txt`
 - Changelog maintenance steps to `README.md`
 - Link to Github repository in `readme.txt`
 - Option to show events of a specific group by indicating its name
-Changed
+#### Changed
 - Use same Markdown style in `README.md` as in other documents
 
 ### [0.1.0] - 2021-01-09
