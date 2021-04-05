@@ -1,7 +1,8 @@
 # Connector for Mobilizon
 Contributors: dwaxweiler
+Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.2.2
+Stable tag: 0.3.0
 Requires at least: 5.6
 Tested up to: 5.7
 Requires PHP: 5.4
@@ -11,12 +12,14 @@ Display mobilizon events in WordPress.
 
 ## Description
 
-Connector for Mobilizon allows you to display the upcoming events of [Mobilizon](https://joinmobilizon.org/), which is a federated event listing platform.
+Connector for Mobilizon allows you to display the upcoming events of [Mobilizon](https://joinmobilizon.org/), which is a federated event listing platform, on your WordPress website.
 
 You can display the upcoming events using a widget and everywhere else using a shortcut.
 
 Shortcut format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
 Optionally, you can only show the events of a specific group by indicatings its name: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
+
+The requests' responses are cached for 2 minutes.
 
 The source code is available on [Github](https://github.com/dwaxweiler/connector-mobilizon).
 
@@ -27,6 +30,15 @@ The source code is available on [Github](https://github.com/dwaxweiler/connector
 4. Shortcut creation
 
 ## Changelog
+
+### [0.3.0] - 2021-04-05
+#### Added
+- Donation link to WordPress Plugin Directory sidebar and to `package.json`
+- Cache requests for 2 minutes
+- Set up ESLint static code analysis
+#### Changed
+- Update luxon dependency
+- Update dev dependencies jsdom, webpack, webpack-cli
 
 ### [0.2.2] - 2021-03-10
 #### Changed
