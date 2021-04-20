@@ -2,7 +2,7 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.3.0
+Stable tag: 0.4.0
 Requires at least: 5.6
 Tested up to: 5.7
 Requires PHP: 5.4
@@ -19,7 +19,7 @@ You can display the upcoming events using a widget and everywhere else using a s
 Shortcut format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
 Optionally, you can only show the events of a specific group by indicatings its name: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
 
-The requests' responses are cached for 2 minutes.
+The requests' responses are cached for 2 minutes in the browser's `sessionStorage`.
 
 The source code is available on [Github](https://github.com/dwaxweiler/connector-mobilizon).
 
@@ -30,6 +30,13 @@ The source code is available on [Github](https://github.com/dwaxweiler/connector
 4. Shortcut creation
 
 ## Changelog
+
+### [0.4.0] - 2021-04-20
+#### Added
+- Show events' location if set: `description` and `locality` fields
+- Plugin icon
+#### Changed
+- Update dev dependencies eslint, jsdom, webpack
 
 ### [0.3.0] - 2021-04-05
 #### Added
