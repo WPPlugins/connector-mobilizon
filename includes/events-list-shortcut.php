@@ -26,9 +26,10 @@ class EventsListShortcut {
 
     $classNamePrefix = NAME;
     $eventsCount = $atts_with_overriden_defaults['events-count'];
+    $locale = str_replace('_', '-', get_locale());
     $groupName = $atts_with_overriden_defaults['group-name'];
     $url = Settings::getUrl();
-    $textDomain = TEXT_DOMAIN;
+    $timeZone = get_option('timezone_string');
 
     ob_start();
     require dirname(__DIR__) . '/view/events-list.php';
