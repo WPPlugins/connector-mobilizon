@@ -2,13 +2,13 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.5.0
+Stable tag: 0.6.0
 Requires at least: 5.6
 Tested up to: 5.7
 Requires PHP: 5.4
 License: Apache-2.0
 
-Display mobilizon events in WordPress.
+Display Mobilizon events in WordPress.
 
 ## Description
 
@@ -16,11 +16,12 @@ Connector for Mobilizon allows you to display the upcoming events of [Mobilizon]
 
 Features
 - Display events as widget and as shortcut
-- Display events' title, date and location if available
+- Display events' title, date, and location if available
+- Cache requests' responses for 2 minutes in the browser's `sessionStorage`
 - Configure number of events to show per widget and per shortcut
 - Optionally filter events by a specific group per widget and per shortcut
-- Set the URL of the Mobilizon instance globally in the settings
-- Cache requests' responses for 2 minutes in the browser's `sessionStorage`
+- Set the URL of the Mobilizon instance in the settings
+- Toggle adding named offset in brackets after the time in the settings
 
 Shortcut format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
 Optionally, you can only show the events of a specific group by indicatings its name: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
@@ -34,6 +35,14 @@ The source code is available on [Github](https://github.com/dwaxweiler/connector
 4. Shortcut creation
 
 ## Changelog
+
+### [0.6.0] - 2021-06-02
+#### Added
+- Optionally display the current offset as short name after the time via the general plugin settings
+#### Changed
+- Update dependencies
+#### Fixed
+- Capitalise Mobilizon name in description
 
 ### [0.5.0] - 2021-05-06
 #### Added
