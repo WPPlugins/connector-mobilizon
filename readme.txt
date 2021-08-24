@@ -2,7 +2,7 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.6.1
+Stable tag: 0.6.2
 Requires at least: 5.6
 Tested up to: 5.8
 Requires PHP: 5.4
@@ -35,6 +35,12 @@ The source code is available on [Github](https://github.com/dwaxweiler/connector
 4. Shortcut creation
 
 ## Changelog
+
+### [0.6.2] - 2021-08-24
+#### Changed
+- Update dependencies
+#### Fixed
+- Fix empty WordPress timezone_string option resulting in Invalid DateTime
 
 ### [0.6.1] - 2021-07-13
 #### Changed
