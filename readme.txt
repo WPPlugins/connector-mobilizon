@@ -2,10 +2,10 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.6.2
+Stable tag: 0.7.0
 Requires at least: 5.6
 Tested up to: 5.8
-Requires PHP: 5.4
+Requires PHP: 7.4
 License: Apache-2.0
 
 Display Mobilizon events in WordPress.
@@ -35,6 +35,18 @@ The source code is available on [Github](https://github.com/dwaxweiler/connector
 4. Shortcut creation
 
 ## Changelog
+
+### [0.7.0] - 2021-12-23
+#### Added
+- Add specific error message for the case the group is not found
+- Add code formatter prettier
+#### Changed
+- Update dependencies
+- Simplify build process
+#### Fixed
+- Fix Invalid DateTime on event end time being null
+#### Security
+- Set minimum PHP version to oldest stable 7.4
 
 ### [0.6.2] - 2021-08-24
 #### Changed
