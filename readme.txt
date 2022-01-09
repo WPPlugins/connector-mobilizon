@@ -2,9 +2,9 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.7.0
+Stable tag: 0.8.0
 Requires at least: 5.6
-Tested up to: 5.8
+Tested up to: 5.9
 Requires PHP: 7.4
 License: Apache-2.0
 
@@ -35,6 +35,16 @@ The source code is available on [Github](https://github.com/dwaxweiler/connector
 4. Shortcut creation
 
 ## Changelog
+
+### [0.8.0] - 2022-01-09
+#### Added
+- Add support for older browsers using babel
+#### Changed
+- Confirm compatibility with WordPress 5.9
+- Update dependencies
+#### Fixed
+- Use ES modules correctly
+- Trim events' location
 
 ### [0.7.0] - 2021-12-23
 #### Added
