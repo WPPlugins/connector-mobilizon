@@ -2,9 +2,9 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.9.0
+Stable tag: 0.9.1
 Requires at least: 5.6
-Tested up to: 6
+Tested up to: 6.0
 Requires PHP: 7.4
 License: Apache-2.0
 
@@ -37,6 +37,19 @@ The source code is available on [Github](https://github.com/dwaxweiler/connector
 4. Shortcut creation
 
 ## Changelog
+
+### [0.9.1] - 2020-05-19
+#### Fixed
+- Fix WordPress compatibility version number
+
+### [0.9.0] - 2020-05-19
+#### Added
+- Improve explanation of group name filter
+#### Changed
+- Update dependencies
+- Confirm compatibility with WordPress 6.0
+#### Fixed
+- Fix displaying error message for the case the group is not found
 
 ### [0.8.0] - 2022-01-09
 #### Added
