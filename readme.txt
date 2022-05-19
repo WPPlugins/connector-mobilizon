@@ -2,9 +2,9 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.8.0
+Stable tag: 0.9.0
 Requires at least: 5.6
-Tested up to: 5.9
+Tested up to: 6
 Requires PHP: 7.4
 License: Apache-2.0
 
@@ -24,7 +24,9 @@ Features
 - Toggle adding named offset in brackets after the time in the settings
 
 Shortcut format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
+
 Optionally, you can only show the events of a specific group by indicatings its name: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
+You have to use their username, e.g. `@nosliensvivants`, and append the name of their instance if they use a different one, e.g. `@yaam_berlin@mobilize.berlin`.
 
 The source code is available on [Github](https://github.com/dwaxweiler/connector-mobilizon).
 
