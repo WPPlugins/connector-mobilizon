@@ -2,7 +2,7 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.9.1
+Stable tag: 0.10.0
 Requires at least: 5.6
 Tested up to: 6.0
 Requires PHP: 7.4
@@ -15,28 +15,40 @@ Display Mobilizon events in WordPress.
 Connector for Mobilizon allows you to display the upcoming events of [Mobilizon](https://joinmobilizon.org/), which is a federated event listing platform, on your WordPress website.
 
 Features
-- Display events as widget and as shortcut
-- Display events' title, date, and location if available
+- Display events as Gutenberg block, as widget and as shortcut
+- Display events' title, date, and location, if available
 - Cache requests' responses for 2 minutes in the browser's `sessionStorage`
-- Configure number of events to show per widget and per shortcut
-- Optionally filter events by a specific group per widget and per shortcut
+- Configure number of events to show per block, per widget and per shortcut
+- Optionally filter events by a specific group per block, per widget and per shortcut
 - Set the URL of the Mobilizon instance in the settings
 - Toggle adding named offset in brackets after the time in the settings
+
+The source code is available on [Github](https://github.com/dwaxweiler/connector-mobilizon).
+
+## Installation
 
 Shortcut format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
 
 Optionally, you can only show the events of a specific group by indicatings its name: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
 You have to use their username, e.g. `@nosliensvivants`, and append the name of their instance if they use a different one, e.g. `@yaam_berlin@mobilize.berlin`.
 
-The source code is available on [Github](https://github.com/dwaxweiler/connector-mobilizon).
-
 ## Screenshots
 1. Events list
 2. General settings
 3. Widget creation
 4. Shortcut creation
+5. Gutenberg block in editor
 
 ## Changelog
+
+### [0.10.0]
+#### Added
+- Add Gutenberg events list block
+- Show loading indicator during request
+#### Changed
+- Set list style type to none and left padding to zero for all occurences
+- Move shortcut usage description into installation section in `readme.txt`
+- Update dependencies
 
 ### [0.9.1] - 2020-05-19
 #### Fixed
