@@ -2,10 +2,10 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.11.0
+Stable tag: 0.11.1
 Requires at least: 5.6
 Tested up to: 6.2
-Requires PHP: 8
+Requires PHP: 7.4
 License: Apache-2.0
 
 Display Mobilizon events in WordPress.
@@ -40,6 +40,10 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 5. Gutenberg block in editor
 
 ## Changelog
+
+### [0.11.1]
+#### Fixed
+- Revert minimum PHP version to 7.4 to allow some more time for upgrading PHP
 
 ### [0.11.0]
 #### Changed
