@@ -2,7 +2,7 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 0.11.5
+Stable tag: 1.0.0
 Requires at least: 5.6
 Tested up to: 6.5
 Requires PHP: 7.4
@@ -16,10 +16,10 @@ Connector for Mobilizon allows you to display the upcoming events of [Mobilizon]
 
 Features
 - Display events as Gutenberg block, as widget and as shortcut
-- Display events' title, date, and location, if available
-- Cache requests' responses for 2 minutes in the browser's `sessionStorage`
+- Display events' title with link, date, and location, if available
+- Cache requests' responses for 2 minutes in the database
 - Configure number of events to show per block, per widget and per shortcut
-- Optionally filter events by a specific group per block, per widget and per shortcut
+- Optionally filter events by a specific public group per block, per widget and per shortcut
 - Set the URL of the Mobilizon instance in the settings
 - Toggle adding named offset in brackets after the time in the settings
 
@@ -40,6 +40,15 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 5. Gutenberg block in editor
 
 ## Changelog
+
+### [1.0.0]
+#### Added
+- Display name of group when it cannot be found
+#### Changed
+- Let backend do requests to API of Mobilizon instance for increased privacy
+- Update dependencies
+#### Fixed
+- Fix displaying more than one block in the editor
 
 ### [0.11.5]
 #### Changed
