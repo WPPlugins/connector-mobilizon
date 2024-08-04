@@ -6,6 +6,12 @@
 #### Fixed
 #### Security
 
+### [1.2.0]
+#### Added
+- Display event picture if available
+#### Changed
+- Update dependencies
+
 ### [1.1.0]
 #### Added
 - Add some spacing between event items

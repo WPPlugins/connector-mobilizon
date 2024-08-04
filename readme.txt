@@ -2,7 +2,7 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 Requires at least: 5.6
 Tested up to: 6.6
 Requires PHP: 7.4
@@ -42,6 +42,12 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 5. Gutenberg block in editor
 
 ## Changelog
+
+### [1.2.0]
+#### Added
+- Display event picture if available
+#### Changed
+- Update dependencies
 
 ### [1.1.0]
 #### Added
