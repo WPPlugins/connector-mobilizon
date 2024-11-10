@@ -2,9 +2,9 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 1.2.0
+Stable tag: 1.3.0
 Requires at least: 5.6
-Tested up to: 6.6
+Tested up to: 6.7
 Requires PHP: 7.4
 License: Apache-2.0
 
@@ -42,6 +42,18 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 5. Gutenberg block in editor
 
 ## Changelog
+
+### [1.3.0]
+#### Added
+- Comment for translators what placeholder will contain
+#### Changed
+- Confirm compatibility with WordPress 6.7
+- Load block script only in footer to reduce waiting time
+- Update dependencies
+#### Fixed
+- Mark event-related data as non-translatable within plugin
+- Add version number to script registration to break browser caching
+- Handle location being null
 
 ### [1.2.0]
 #### Added
