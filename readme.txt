@@ -2,7 +2,7 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 1.4.0
+Stable tag: 2.0.0
 Requires at least: 5.6
 Tested up to: 6.8
 Requires PHP: 7.4
@@ -16,18 +16,24 @@ Connector for Mobilizon allows you to display the upcoming events of [Mobilizon]
 
 Features
 - Display events as Gutenberg block, as widget and as shortcut
-- Display events' title with link, date, and location, if available
+- Display events' picture, if available, title with link, date, and location, if available
 - Cache requests' responses for 2 minutes in the database
 - Configure number of events to show per block, per widget and per shortcut
 - Optionally filter events by a specific public group per block, per widget and per shortcut
 - Set the URL of the Mobilizon instance in the settings
-- Toggle adding named offset in brackets after the time in the settings
 
 This plugin requests the events via Mobilizon's GraphQL API.
 
 The source code is available on [Github](https://github.com/dwaxweiler/connector-mobilizon).
 
 ## Installation
+
+Install this plugin on the "Add Plugin" page in the administrator backend of your WordPress website by searching for it by its name or by uploading its archive by clicking on "Upload Plugin".
+In both cases, you then need to click the corresponding "Install now" button.
+
+After the installation, you can adapt the URL of the Mobilizon instance whose events you want to list on the plugin's settings' page.
+
+### Shortcut usage
 
 Shortcut format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
 
@@ -42,6 +48,24 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 5. Gutenberg block in editor
 
 ## Changelog
+
+### [2.0.0]
+#### Added
+- Display "Show more events" button below the events list
+- Document basic installation
+- Add settings link to action links of plugin on plugins page
+- Add donation link to meta row of plugin on plugins page
+#### Changed
+- Use `wp_remote_get()` instead of cURL functions for downloading the images
+- Use date and time formats from general site settings
+- Update dependencies
+#### Deprecated
+#### Removed
+- Removed option "Display named offset"
+#### Fixed
+- Show group not found error message in block
+#### Security
+- Escape translated strings to prevent HTML injections
 
 ### [1.4.0]
 #### Changed

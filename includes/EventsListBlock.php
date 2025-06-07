@@ -13,8 +13,8 @@ class EventsListBlock {
       ], '<wordpress-version>', array('in_footer' => true));
     register_block_type(NAME . '/events-list', [
       'api_version' => 2,
-      'title' => __('Events List', 'connector-mobilizon'),
-      'description' =>  __('A list of the upcoming events of the connected Mobilizon instance.', 'connector-mobilizon'),
+      'title' => esc_html__('Events List', 'connector-mobilizon'),
+      'description' =>  esc_html__('A list of the upcoming events of the connected Mobilizon instance.', 'connector-mobilizon'),
       'category' => 'widgets',
       'icon' => 'list-view',
       'supports' => [
@@ -43,15 +43,17 @@ class EventsListBlock {
 
     ob_start();
     try {
+      $showMoreUrl = Settings::getUrl();
       if ($groupName) {
         $events = GraphQlClient::get_upcoming_events_by_group_name($url, (int) $eventsCount, $groupName);
+        $showMoreUrl .= '/@' . $groupName . '/events';
       } else {
         $events = GraphQlClient::get_upcoming_events($url, (int) $eventsCount);
       }
 
-      $locale = get_locale();
-      $isShortOffsetNameShown = Settings::isShortOffsetNameShown();
-      $timeZone = wp_timezone_string();
+      $dateFormat = SiteSettings::getDateFormat();
+      $timeFormat = SiteSettings::getTimeFormat();
+      $timeZone = SiteSettings::getTimeZone();
 
       require dirname(__DIR__) . '/view/events-list.php';
     } catch (GeneralException $e) {

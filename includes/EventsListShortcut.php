@@ -26,15 +26,17 @@ class EventsListShortcut {
 
     ob_start();
     try {
+      $showMoreUrl = Settings::getUrl();
       if ($groupName) {
         $events = GraphQlClient::get_upcoming_events_by_group_name($url, (int) $eventsCount, $groupName);
+        $showMoreUrl .= '/@' . $groupName . '/events';
       } else {
         $events = GraphQlClient::get_upcoming_events($url, (int) $eventsCount);
       }
 
-      $locale = get_locale();
-      $isShortOffsetNameShown = Settings::isShortOffsetNameShown();
-      $timeZone = wp_timezone_string();
+      $dateFormat = SiteSettings::getDateFormat();
+      $timeFormat = SiteSettings::getTimeFormat();
+      $timeZone = SiteSettings::getTimeZone();
 
       require dirname(__DIR__) . '/view/events-list.php';
     } catch (GeneralException $e) {
