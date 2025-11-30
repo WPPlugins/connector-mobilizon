@@ -2,9 +2,9 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 2.0.0
+Stable tag: 2.1.0
 Requires at least: 5.6
-Tested up to: 6.8
+Tested up to: 6.9
 Requires PHP: 7.4
 License: Apache-2.0
 
@@ -19,7 +19,7 @@ Features
 - Display events' picture, if available, title with link, date, and location, if available
 - Cache requests' responses for 2 minutes in the database
 - Configure number of events to show per block, per widget and per shortcut
-- Optionally filter events by a specific public group per block, per widget and per shortcut
+- Optionally filter events by one or more public groups per block, per widget and per shortcut
 - Set the URL of the Mobilizon instance in the settings
 
 This plugin requests the events via Mobilizon's GraphQL API.
@@ -37,17 +37,30 @@ After the installation, you can adapt the URL of the Mobilizon instance whose ev
 
 Shortcut format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
 
-Optionally, you can only show the events of a specific group by indicatings its name: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
+Optionally, you can only show the events of one or more groups by indicatings their names: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
+Multiple group names have to be separated by comma: `[connector-mobilizon-events-list events-count=3 group-name="mygroup1,mygroup2,mygroup3"]`
 You have to use their username, e.g. `@nosliensvivants`, and append the name of their instance if they use a different one, e.g. `@yaam_berlin@mobilize.berlin`.
 
 ## Screenshots
-1. Events list
-2. General settings
-3. Widget creation
-4. Shortcut creation
-5. Gutenberg block in editor
+1. List of 3 events
+2. List of 4 events of one group
+3. Gutenberg block in editor
+4. Widget creation
+5. Shortcut creation
+6. General settings
 
 ## Changelog
+
+### [2.1.0]
+#### Added
+- Allow to filter by multiple group names
+#### Changed
+- Confirm compatibility with WordPress 6.9
+- Update dependencies
+#### Removed
+- Revert escaping strings in blocks as React takes care of it
+#### Security
+- Add missing output escapes detected by Plugin Check
 
 ### [2.0.0]
 #### Added
@@ -59,7 +72,6 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 - Use `wp_remote_get()` instead of cURL functions for downloading the images
 - Use date and time formats from general site settings
 - Update dependencies
-#### Deprecated
 #### Removed
 - Removed option "Display named offset"
 #### Fixed

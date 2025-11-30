@@ -6,6 +6,17 @@
 #### Fixed
 #### Security
 
+### [2.1.0]
+#### Added
+- Allow to filter by multiple group names
+#### Changed
+- Confirm compatibility with WordPress 6.9
+- Update dependencies
+#### Removed
+- Revert escaping strings in blocks as React takes care of it
+#### Security
+- Add missing output escapes detected by Plugin Check
+
 ### [2.0.0]
 #### Added
 - Display "Show more events" button below the events list
@@ -16,7 +27,6 @@
 - Use `wp_remote_get()` instead of cURL functions for downloading the images
 - Use date and time formats from general site settings
 - Update dependencies
-#### Deprecated
 #### Removed
 - Removed option "Display named offset"
 #### Fixed
