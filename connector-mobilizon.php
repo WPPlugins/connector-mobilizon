@@ -4,7 +4,7 @@
  * Author:            Daniel Waxweiler
  * Author URI:        https://www.danielwaxweiler.net/
  * Description:       Display Mobilizon events in WordPress.
- * Version:           2.1.0
+ * Version:           2.2.0
  * Requires at least: 5.6
  * Requires PHP:      7.4
  * License:           Apache-2.0
