@@ -2,9 +2,9 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 2.2.0
+Stable tag: 2.3.0
 Requires at least: 5.6
-Tested up to: 6.9
+Tested up to: 7.0
 Requires PHP: 7.4
 License: Apache-2.0
 
@@ -60,6 +60,11 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 6. General settings
 
 ## Changelog
+
+### [2.3.0]
+#### Changed
+- Confirm compatibility with WordPress 7.0
+- Update dependencies
 
 ### [2.2.0]
 #### Added
