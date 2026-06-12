@@ -2,7 +2,7 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 2.3.0
+Stable tag: 2.4.0
 Requires at least: 5.6
 Tested up to: 7.0
 Requires PHP: 7.4
@@ -47,8 +47,8 @@ Use the developer tools of your browser to check all the names.
 
 Shortcut format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
 
-Optionally, you can only show the events of one or more groups by indicatings their names: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
-Multiple group names have to be separated by comma: `[connector-mobilizon-events-list events-count=3 group-name="mygroup1,mygroup2,mygroup3"]`
+Optionally, you can only show the events of one or more groups by indicatings their usernames: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
+Multiple group usernames have to be separated by comma: `[connector-mobilizon-events-list events-count=3 group-name="mygroup1,mygroup2,mygroup3"]`
 You have to use their username, e.g. `@nosliensvivants`, and append the name of their instance if they use a different one, e.g. `@yaam_berlin@mobilize.berlin`.
 
 ## Screenshots
@@ -60,6 +60,13 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 6. General settings
 
 ## Changelog
+
+### [2.4.0]
+#### Changed
+- Display group name instead of username on show more button
+- Update dependencies
+#### Fixed
+- Clarify that group usernames are used in group filter
 
 ### [2.3.0]
 #### Changed
