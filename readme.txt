@@ -2,9 +2,9 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 2.4.0
-Requires at least: 5.6
-Tested up to: 7.0
+Stable tag: 2.5.0
+Requires at least: 6.3
+Tested up to: 7.1
 Requires PHP: 7.4
 License: Apache-2.0
 
@@ -15,14 +15,14 @@ Display Mobilizon events in WordPress.
 Connector for Mobilizon allows you to display the upcoming events of [Mobilizon](https://joinmobilizon.org/), which is a federated event listing platform, on your WordPress website.
 
 Features
-- Display events as Gutenberg block, as widget and as shortcut
+- Display events as Gutenberg block, as widget and as shortcode
 - Display events' picture, if available, title with link, date, and location, if available
 - Cache requests' responses for 2 minutes in the database
-- Configure number of events to show per block, per widget and per shortcut
-- Optionally filter events by one or more public groups per block, per widget and per shortcut
+- Configure number of events to show per block, per widget and per shortcode
+- Optionally filter events by one or more public groups per block, per widget and per shortcode
 - Set the URL of the Mobilizon instance in the settings
 
-This plugin requests the events via Mobilizon's GraphQL API.
+This plugin requests the events via Mobilizon's GraphQL API and respects the events' start and end time display options.
 
 The source code is available on [Github](https://github.com/dwaxweiler/connector-mobilizon).
 
@@ -43,9 +43,9 @@ The BEM naming convention is used, which results in the following class names:
 
 Use the developer tools of your browser to check all the names.
 
-### Shortcut usage
+### Shortcode usage
 
-Shortcut format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
+Shortcode format with limiting the number of events to show to 3 for example: `[connector-mobilizon-events-list events-count=3]`
 
 Optionally, you can only show the events of one or more groups by indicatings their usernames: `[connector-mobilizon-events-list events-count=3 group-name="mygroup"]`
 Multiple group usernames have to be separated by comma: `[connector-mobilizon-events-list events-count=3 group-name="mygroup1,mygroup2,mygroup3"]`
@@ -56,10 +56,22 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 2. List of 4 events of one group
 3. Gutenberg block in editor
 4. Widget creation
-5. Shortcut creation
+5. Shortcode creation
 6. General settings
 
 ## Changelog
+
+### [2.5.0]
+#### Added
+- Respect Mobilizon's start and end time display options
+#### Changed
+- Confirm compatibility with WordPress 7.1
+- Make the events list block compatible with Block API version 3 for iframe editor compatibility, requiring WordPress 6.3 as new minimum
+#### Fixed
+- Use correct WordPress terminology shortcode
+#### Security
+- Upgrade dependencies
+- Prevent XSS injections in block editor via malicious event titles
 
 ### [2.4.0]
 #### Changed
@@ -191,7 +203,7 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 - Show loading indicator during request
 #### Changed
 - Set list style type to none and left padding to zero for all occurences
-- Move shortcut usage description into installation section in `readme.txt`
+- Move shortcode usage description into installation section in `readme.txt`
 - Update dependencies
 
 ### [0.9.1] - 2020-05-19
