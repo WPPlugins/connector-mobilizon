@@ -4,11 +4,16 @@
  * Author:            Daniel Waxweiler
  * Author URI:        https://www.danielwaxweiler.net/
  * Description:       Display Mobilizon events in WordPress.
- * Version:           2.5.0
+ * Version:           2.6.0
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * License:           Apache-2.0
  */
+
+// Exit if this file is called directly.
+if (!defined('ABSPATH')) {
+  exit;
+}
 
 require_once __DIR__ . '/includes/exceptions/GeneralException.php';
 require_once __DIR__ . '/includes/exceptions/GroupNotFoundException.php';
@@ -25,11 +30,6 @@ require_once __DIR__ . '/includes/GraphQlClient.php';
 require_once __DIR__ . '/includes/EventsListBlock.php';
 require_once __DIR__ . '/includes/EventsListShortcode.php';
 require_once __DIR__ . '/includes/EventsListWidget.php';
-
-// Exit if this file is called directly.
-if (!defined('ABSPATH')) {
-  exit;
-}
 
 final class Mobilizon_Connector {
 
