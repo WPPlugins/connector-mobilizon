@@ -2,10 +2,10 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 2.6.1
+Stable tag: 2.6.2
 Requires at least: 6.3
 Tested up to: 7.2
-Requires PHP: 8
+Requires PHP: 8.0
 License: Apache-2.0
 
 Display Mobilizon events in WordPress.
@@ -60,6 +60,10 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 6. General settings
 
 ## Changelog
+
+### [2.6.2]
+#### Fixed
+- Fix minimum PHP version not being read
 
 ### [2.6.1]
 #### Removed
