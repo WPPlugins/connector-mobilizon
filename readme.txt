@@ -2,10 +2,10 @@
 Contributors: dwaxweiler
 Donate link: https://paypal.me/dwaxweiler
 Tags: mobilizon, events
-Stable tag: 2.6.0
+Stable tag: 2.6.1
 Requires at least: 6.3
 Tested up to: 7.2
-Requires PHP: 7.4
+Requires PHP: 8
 License: Apache-2.0
 
 Display Mobilizon events in WordPress.
@@ -61,18 +61,32 @@ You have to use their username, e.g. `@nosliensvivants`, and append the name of 
 
 ## Changelog
 
+### [2.6.1]
+#### Removed
+- Remove unused dependency esm
+#### Fixed
+- Set minimum PHP version to version 8.0 to reflect usage
+- Fix caching of events filtered by groups by removing the timestamp from the key
+#### Security
+- Escape URLs with `esc_url()` instead of `esc_attr()`
+- Improve security and privacy when opening external links from editor
+- Validate queries to external URLs to avoid Server Side Request Forgery (SSRF) attacks
+- Prevent downloading images exhausting resources by specifying a size limit of 10 MB
+- Harden direct file access check of `uninstall.php`
+
 ### [2.6.0]
 #### Changed
 - Confirm compatibility with WordPress 7.2
 - Upgrade dependencies
 - Respect WordPress HTTP settings by switching to `wp_remote_post()` for GraphQL requests
-- Harden direct file access check
 - Reduce number of calls to load URL from settings
 #### Removed
 - Remove HTML escaping from exception constructors
 #### Fixed
 - Fix group username filter on widgets
 - Fix showing group not found error message in editor
+#### Security
+- Harden direct file access check
 
 ### [2.5.0]
 #### Added

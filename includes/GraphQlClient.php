@@ -8,14 +8,11 @@ if (!defined('ABSPATH')) {
 
 final class GraphQlClient {
 
-  public static function query(string $endpoint, string $query, array $variables = [], ?string $token = null): array
+  public static function query(string $endpoint, string $query, array $variables = []): array
   {
     $headers = ['Content-Type' => 'application/json'];
-    if ($token !== null) {
-        $headers[] = $headers['Authorization'] = 'bearer ' . $token;
-    }
 
-    $response = wp_remote_post($endpoint, [
+    $response = wp_safe_remote_post($endpoint, [
         'headers' => $headers,
         'body'    => wp_json_encode(['query' => $query, 'variables' => $variables]),
     ]);
@@ -70,7 +67,8 @@ final class GraphQlClient {
       }
       GRAPHQL;
 
-    $cachedEvents = EventsCache::get(['url' => $url, 'query' => $query, 'limit' => $limit]);
+    $cacheKey = ['url' => $url, 'query' => $query, 'limit' => $limit];
+    $cachedEvents = EventsCache::get($cacheKey);
     if ($cachedEvents !== false) {
       return $cachedEvents;
     }
@@ -91,7 +89,7 @@ final class GraphQlClient {
       unset($event);
     }
 
-    EventsCache::set(['url' => $url, 'query' => $query, 'limit' => $limit], $events);
+    EventsCache::set($cacheKey, $events);
     return $events;
   }
 
@@ -154,7 +152,8 @@ final class GraphQlClient {
       $queryVariables["group{$index}"] = $groupUsername;
     }
 
-    $cachedResults = EventsCache::get(['url' => $url, 'query' => $query, 'afterDatetime' => $afterDatetime, 'groupUsernames' => implode(',', $groupUsernames), 'limit' => $limit]);
+    $cacheKey = ['url' => $url, 'query' => $query, 'groupUsernames' => implode(',', $groupUsernames), 'limit' => $limit];
+    $cachedResults = EventsCache::get($cacheKey);
     if ($cachedResults !== false) {
       return $cachedResults;
     }
@@ -192,7 +191,7 @@ final class GraphQlClient {
     }
 
     $result = ['events' => $events, 'groups' => $groups];
-    EventsCache::set(['url' => $url, 'query' => $query, 'afterDatetime' => $afterDatetime, 'groupUsernames' => implode(',', $groupUsernames), 'limit' => $limit], $result);
+    EventsCache::set($cacheKey, $result);
     return $result;
   }
 
@@ -209,7 +208,9 @@ final class GraphQlClient {
   }
 
   private static function download_image($url) {
-    $response = wp_remote_get($url);
+    $response = wp_safe_remote_get($url, [
+      'limit_response_size' => 10 * MB_IN_BYTES
+    ]);
     
     if (is_wp_error($response)) {
       return false;
